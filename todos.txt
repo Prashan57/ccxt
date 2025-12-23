@@ -1,0 +1,12 @@
+1.	Average of the selling and buying price
+2.	Keep track of each record
+3.	User handling strategy
+
+geometric strategy
+dynamic price range
+
+server
+
+mix - arithmetic and geometric
+
+connector 
